@@ -54,7 +54,7 @@ class ProductCreateView(LoginRequiredMixin, PermissionRequiredMixin, CreateView)
 
 class ProductDetailView(LoginRequiredMixin, PermissionRequiredMixin, DetailView):
     model = models.Product
-    template_name = 'Product_detail.html'
+    template_name = 'product_detail.html'
     permission_required = 'products.view_product'
 
 
